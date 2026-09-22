@@ -1,0 +1,20 @@
+{
+  "src/editor.js": {
+    "file": "assets/editor-BbzxKeUm.js",
+    "name": "editor",
+    "src": "src/editor.js",
+    "isEntry": true,
+    "css": [
+      "assets/editor-Cw9xWRSw.css"
+    ]
+  },
+  "src/frontend.js": {
+    "file": "assets/frontend-CKTuUbnZ.js",
+    "name": "frontend",
+    "src": "src/frontend.js",
+    "isEntry": true,
+    "css": [
+      "assets/frontend-BV0JDVHe.css"
+    ]
+  }
+}

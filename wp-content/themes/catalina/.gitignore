@@ -1,0 +1,13 @@
+node_modules/
+.cache/
+.phpcs.cache
+debug.log
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
